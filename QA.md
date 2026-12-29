@@ -23,3 +23,9 @@ Production build passed. Contact, Tools, About and Adobe routes checked at 320, 
 - Three representative first-page scanned form layouts visually checked. Header, original cell contents and bottom notes replaced; source filenames and originals omitted.
 - All 3 sanitized PDFs created from raster only; no original PDF metadata or hidden text. Visual and OCR privacy checks did not find original site/client/address labels.
 - All three survey choices, pre-filled highlighted data, PDF links, review, generation, output and reset tested at 320, 390, 768 and 1440 px. PDF and CSV exports parsed and checked for matching fictional job IDs, building names, directions and rows.
+
+## v0.5 artwork output
+Production build passed. Real InDesign signs inspected as private reference; no real-client artwork PDFs included. Tested GR 150 mm, GK 200 mm and BK 100 mm at 1440, 390 and 320 px respectively, including review/build/output, PNG previews, PDF geometry and text, and CSV. The standalone vector sign PDFs have exact sample page dimensions, one Flats heading, matching reviewed numbers, arrows, styles and demo labelling. Helvetica-compatible substitute used, not the licensed production font. No raw client PDF included or production system connected.
+
+## v0.6 original artwork
+Three non-identifying single sign pages converted to outlined vector shapes without original metadata or font programs, demo-labeled. Matched the highlighted fictional entries in the three scan layouts. Tested default artwork at 1440, 390 and 320 px; editing switches to explicitly labelled illustration and restore returns exact artwork. Quantity changes preserve actual artwork. All standalone downloads matched source sample PDFs byte for byte; A4 job sheets visually checked with embedded artwork and reviewed quantity, CSV matched sample values.
